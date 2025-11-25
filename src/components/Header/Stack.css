@@ -1,0 +1,23 @@
+.stack-container {
+  position: relative;
+  perspective: 600px;
+}
+
+.card-rotate {
+  position: absolute;
+  cursor: grab;
+}
+
+.card {
+  border-radius: 20px;
+  border: 5px solid #ffffff;
+  overflow: hidden;
+}
+
+.card-image {
+  pointer-events: none;
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+}
+

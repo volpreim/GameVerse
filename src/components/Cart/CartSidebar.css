@@ -1,0 +1,184 @@
+
+:root {
+  --sidebar-bg: #1a1a1a;
+  --text-color: #fff;
+  --primary-color: rgb(129, 129, 129); 
+  --remove-color: #ff4d4d;
+  --overlay-bg: rgba(0, 0, 0, 0.9);
+  --item-border-color: #333; 
+  --item-bg-hover: #2a2a2a; 
+}
+
+/* 1. Overlay (Fondo Oscuro) */
+.cart-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--overlay-bg);
+  z-index: 9;
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
+
+/* 2. Sidebar (Contenedor Principal) */
+.cart-sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: min(500px, 90%);
+  height: 100%;
+  background-color: var(--sidebar-bg);
+  color: var(--text-color);
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem 1.2rem;
+  box-shadow: -10px 0 30px rgba(0, 0, 0, 0.7);
+  transform: translateX(0);
+  transition: transform 0.3s ease-out;
+}
+
+/* 3. Encabezado */
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.cart-header h2 {
+    font-size: 1.6rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* 4. Botón de Cerrar (X) */
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: var(--text-color);
+  cursor: pointer;
+  padding: 0.25rem;
+  transition: color 0.2s ease;
+}
+
+.close-btn:hover {
+  color: var(--primary-color);
+}
+
+/* 5. Contenedor de Items */
+.cart-items {
+  flex-grow: 1;
+  overflow-y: auto;
+  margin-bottom: 0.5rem; 
+  padding-right: 0.2rem; 
+}
+
+/* 6. Item Individual - "Encerrados" y Alineación de Precios */
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; 
+  padding: 0.8rem 0.5rem; 
+  margin-bottom: 0.75rem; 
+  border: 1px solid var(--item-border-color); 
+  border-radius: 4px; 
+  background-color: #222; 
+  transition: background-color 0.2s ease;
+}
+
+.cart-item:hover {
+  background-color: var(--item-bg-hover); 
+  transform: translateY(1px);
+  box-shadow: 9px 9px 28px rgba(0, 255, 255, 0.805);
+  border: 1px solid #00fffb;
+
+
+}
+
+.item-details {
+    margin-bottom: 80px;
+    display: flex;
+    flex-direction: column;
+    font-size: 1rem;
+    flex-grow: 1; 
+}
+
+.item-details span:first-child {
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+}
+
+.item-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem; 
+}
+
+.item-price {
+    font-weight: bold;
+    color: var(--text-color);
+}
+
+/* 7. Botón de Remover */
+.remove-btn {
+  background: none;
+  border: none;
+  color: var(--remove-color);
+  font-size: 1.7rem;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+  line-height: 1;
+}
+
+.remove-btn:hover {
+  opacity: 0.7;
+}
+
+/* 8. Pie de Página (Totales y Botón de Pago) */
+.cart-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem; 
+  padding-top: 0.8rem; 
+  border-top: 2px solid #333;
+}
+
+.cart-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* 9. Botón de Pagar/Checkout - "Verificar" */
+.checkout-btn {
+    margin-bottom: 70px;
+  padding: 0.75rem 1.5rem;
+  background-color: var(--primary-color);
+  border: none;
+  color: #000; 
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 4px;
+  text-transform: uppercase;
+  transition: background-color 0.2s ease;
+  width: 100%;
+}
+
+.checkout-btn:hover {
+  background-color: #00fffb;
+}
+
+/* 10. Carrito Vacío */
+.empty-cart {
+  color: #343434;
+  font-style: italic;
+  text-align: center;
+  padding: 2rem 0;
+}

@@ -1,0 +1,151 @@
+/* src/pages/GameDetailsPage.css */
+
+.game-details-page {
+    background-color: #202020;
+    color: white;
+    min-height: 100vh;
+    padding-top: 50px; /* Espacio para el Navbar fijo */
+}
+
+
+.game-details-page p, .game-details-page h2, .game-details-page h3 {
+    color: #ffffff; 
+}
+
+.about-box p {
+
+    color: #cccccc; /* Un gris claro sutil */
+    font-size: 1.2rem;
+    line-height: 1.5;
+}
+
+.details-wrapper {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 30px 40px;
+}
+
+.back-link {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-size: 1.4rem;
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 25px;
+    transition: color 0.2s;
+}
+.back-link:hover {
+    color: #00ffff;
+}
+
+.game-title {
+    font-size: 3rem;
+    margin-bottom: 30px;
+    font-weight: 800;
+    text-decoration: underline;
+}
+
+/* --- ESTRUCTURA DE 2 COLUMNAS --- */
+
+.main-content-row {
+    display: flex;
+    gap: 40px;
+}
+
+.image-column {
+    flex: 2; /* Columna de imagen ocupa 2/3 del espacio */
+}
+
+.details-column {
+    flex: 1; /* Columna de detalles ocupa 1/3 del espacio */
+    padding-top: 20px;
+}
+
+.game-main-image {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* --- CAJA DE DETALLES --- */
+
+/* src/pages/GameDetailsPage.css (Fragmento del .about-box) */
+
+.about-box {
+    background-color: #222;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6); 
+    transition: box-shadow 0.4s ease-in-out, transform 0.3s ease-out; 
+    position: relative; 
+}
+
+.about-box:hover {
+    box-shadow: 
+        0 0 10px rgba(0, 255, 234, 0.836), /* Luz interior azul/cyan */
+        0 0 20px rgba(0, 191, 255, 0.699), /* Luz exterior más suave */
+        0 8px 16px rgba(99, 99, 99, 0.8);    /* Sombra base para la elevación */
+    transform: translateY(-4px); 
+}
+
+
+.about-title {
+    font-size: 1.7rem;
+    border-bottom: 1px solid #333;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.details-separator {
+    border-color: #333;
+    margin: 15px 0;
+}
+
+/* --- CAJA DE PRECIO Y ACCIÓN --- */
+
+.price-action-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: #292929;
+    border-radius: 8px;
+}
+
+.price-tag {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.add-to-cart-btn {
+    padding: 12px 25px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(49, 49, 49);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #00f7ff;
+    color: #ffffff;
+}
+
+.title-like-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.wishlist-btn {
+    color: #00f7ff;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+

@@ -1,0 +1,265 @@
+/* -------------------------------------- */
+/* src/pages/CheckoutPage.css - ESTILO COMPLETO MEJORADO */
+/* -------------------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Iceberg&display=swap');
+/* 1. LAYOUT PRINCIPAL Y CONTENEDOR */
+.checkout-wrapper {
+    background-color: #121212;
+    color: #fff;
+    min-height: 100vh;
+    padding-top: 80px;
+    font-family: "Iceberg", sans-serif;
+}
+
+.checkout-content {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 30px;
+}
+
+.checkout-back-btn {
+    background: none;
+    border: none;
+    color: #92f;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    margin-bottom: 25px;
+    transition: color 0.2s, transform 0.2s;
+}
+.checkout-back-btn:hover {
+    color: #fff;
+    transform: translateX(-3px);
+}
+
+.checkout-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 40px;
+    border-bottom: 2px solid #333;
+    padding-bottom: 10px;
+}
+
+/* 2. ESTRUCTURA DE COLUMNAS */
+.checkout-layout {
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.checkout-form-column {
+    flex: 2;
+    min-width: 300px;
+}
+
+.checkout-summary-column {
+    flex: 1;
+    min-width: 250px;
+}
+
+/* 3. FORMULARIOS E INPUTS */
+.form-heading {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #00ffff;
+    font-weight: 600;
+}
+
+.shipping-form,
+.payment-form-detail {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.shipping-form input,
+.payment-form input,
+.paypal-info input {
+    width: 100%;
+    padding: 15px 15px 15px 25px; /* espacio a la izquierda */
+    border-radius: 6px;
+    border: 1px solid #555;
+    background-color: #1e1e1e;
+    color: #fff;
+    font-size: 1rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    box-sizing: border-box;
+}
+
+.shipping-form input:focus,
+.payment-form input:focus,
+.paypal-info input:focus {
+    border-color: #92f;
+    box-shadow: 0 0 8px #92f;
+    outline: none;
+}
+
+.city-zip-group {
+    display: flex;
+    gap: 15px;
+}
+.city-zip-group input {
+    width: 50%;
+}
+
+/* 4. MÉTODOS DE PAGO */
+.payment-methods {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.payment-btn {
+    width: 100%;
+    padding: 12px 25px;
+    background-color: #333;
+    color: white;
+    border: 1px solid #333;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s;
+}
+
+.payment-btn:hover {
+    background-color: #555;
+}
+
+.active-payment-btn {
+    background-color: #92f;
+    border-color: #92f;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(146, 94, 255, 0.4);
+}
+
+/* 5. FORMULARIOS CONDICIONALES */
+.payment-form {
+    background-color: #2a2a2a;
+    padding: 20px 25px;
+    border-radius: 12px;
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border: 1px solid #444;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.payment-form:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+}
+
+.card-exp-cvc {
+    display: flex;
+    gap: 10px;
+}
+
+.card-exp-cvc input {
+    flex: 1;
+}
+
+.paypal-info,
+.efectivo-info {
+    margin-top: 15px;
+    padding: 15px;
+    background-color: #333333;
+    border-radius: 6px;
+}
+
+.paypal-info input {
+    margin-top: 10px;
+}
+
+/* 6. RESUMEN DEL PEDIDO */
+.summary-box {
+    background-color: #1e1e1e;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    position: sticky;
+    top: 100px;
+    max-height: calc(100vh - 120px);
+    display: flex;
+    flex-direction: column;
+}
+
+.summary-heading {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    color: #00ffff;
+    border-bottom: 1px solid #333;
+    padding-bottom: 10px;
+}
+
+.summary-item-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px 0;
+    overflow-y: auto;
+    flex-grow: 1;
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    font-size: 0.95rem;
+    color: #ccc;
+    border-bottom: 1px solid #2a2a2a;
+}
+.summary-item:last-child {
+    border-bottom: none;
+}
+
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 15px;
+    border-top: 2px solid #333;
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.final-price {
+    color: #00ffff;
+}
+
+/* 7. BOTÓN FINAL DE PAGO */
+.final-pay-btn {
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+    background-color: #92f;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.final-pay-btn:hover {
+    background-color: #7b4adb;
+    transform: translateY(-2px);
+}
+
+/* 8. RESPONSIVE */
+@media screen and (max-width: 1024px) {
+    .checkout-layout {
+        flex-direction: column;
+    }
+    .checkout-form-column, .checkout-summary-column {
+        flex: unset;
+        width: 100%;
+    }
+}

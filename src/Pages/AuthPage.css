@@ -1,0 +1,183 @@
+/* src/pages/AuthPage.css (CSS compartido para Login y Registro) */
+
+/* --- LAYOUT Y FONDO --- */
+.auth-wrapper {
+    position: relative;
+    min-height: 100vh;
+    width: 100%;
+    background-color: #1a1a1a; 
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.bg-squares-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1; /* Fondo detrás */
+}
+
+.auth-container {
+    position: relative;
+    z-index: 10; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+}
+
+/* --- BOTÓN VOLVER --- */
+.back-btn {
+    position: fixed; 
+    top: 30px;
+    left: 40px;
+    background: none;
+    border: 2px solid transparent; /* Necesario para animar el borde */
+    color: #eee;
+    z-index: 20; 
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    padding: 8px 14px; /* Para que el borde se vea más limpio */
+    border-radius: 8px;
+    transition: 
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.back-btn:hover {
+    background-color: rgba(255, 255, 255, 0.15); /* Blanco transparente */
+    border-color: #fff; /* Borde blanco */
+    color: #00eaff; /* Tu color que ya usabas */
+    transform: translateX(-3px);
+}
+
+
+/* --- CAJA DEL FORMULARIO --- */
+.auth-box {
+    width: 100%;
+    max-width: 420px;
+    padding: 35px 30px;
+    background: rgba(33, 33, 33, 0.85); /* Fondo oscuro transparente */
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.352);
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(6, 222, 226, 0.341);
+    text-align: center;
+}
+
+.auth-title {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #00eaff;
+    margin-bottom: 5px;
+}
+
+.auth-subtitle {
+    font-size: 0.95rem;
+    color: #a0a0a0;
+    margin-bottom: 30px;
+}
+
+/* --- FORMULARIO Y INPUTS --- */
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-group {
+    text-align: left;
+    width: 100%;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+    color: #dce1e8;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    border-radius: 8px;
+    font-size: 1rem;
+    box-sizing: border-box; /* CLAVE para que el padding no rompa el ancho */
+}
+
+.input-group input:focus {
+    border-color: #00f7ff;
+    box-shadow: 0 0 8px rgba(76, 213, 255, 0.5);
+    outline: none;
+}
+
+.password-wrapper {
+    position: relative;
+}
+
+.password-wrapper input {
+    padding-right: 40px;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #a0a0a0;
+}
+
+.error-msg {
+    color: #ff6b6b;
+    font-size: 0.8rem;
+    margin-top: 5px;
+    text-align: left;
+}
+
+/* --- Botón principal --- */
+.auth-btn {
+    margin-top: 15px;
+    padding: 14px;
+    background: linear-gradient(135deg, #4bedff, #4c68ff);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.auth-btn:hover {
+    color: #1a1a1a;
+    background: linear-gradient(135deg, #7a3ce6, #3ed9d9);
+    transform: translateY(-7px);
+}
+
+/* --- Enlace de Registro/Login --- */
+.link-text {
+    margin-top: 25px;
+    font-size: 0.9rem;
+}
+
+.auth-link {
+    color: #00eaff;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.2s;
+}

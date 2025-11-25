@@ -1,0 +1,56 @@
+.products-page-container {
+    background-color: #292828;  
+    color: #00ffff; 
+    min-height: 100vh;
+    padding-top: 50px; 
+    padding-bottom: 50px;
+    position: relative;
+    z-index: 1; 
+}
+
+.products-page-container h1 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #ffffff;
+}
+
+.product-layout-container {
+    display: flex;
+    max-width: 1700px; 
+    margin: 0 auto; 
+    padding: 0 20px;
+    gap: 30px; 
+}
+
+.filter-sidebar-container {
+    width: 50px; 
+    flex-shrink: 0; 
+    padding-top: 10px;
+}
+
+.product-grid-container {
+    flex-grow: 1; 
+    min-width: 0; 
+}
+
+.product-section-title {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #505050;
+    padding-bottom: 10px;
+}
+
+.product-cards-wrapper { /* Clase base, o .product-cards-wrapper--grid si usas la clase dinámica */
+    margin-left: 250px;
+    max-width: 1500px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px; /* Espacio entre las tarjetas */
+}
+
+@media (max-width: 1290px) {
+    .product-cards-wrapper {
+        grid-template-columns: repeat(2, 1fr); 
+    }
+}

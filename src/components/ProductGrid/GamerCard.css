@@ -1,0 +1,239 @@
+/* --- TARJETA PRINCIPAL --- */
+
+/* Quitar cualquier subrayado o línea en los Links de las tarjetas */
+.gamer-card,
+.gamer-card * {
+    text-decoration: none !important;
+}
+
+/* Quitar líneas moradas en focus o hover */
+.gamer-card:focus,
+.gamer-card:focus-visible,
+.gamer-card:active {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* Asegurar que ningún LINK interno genere underline */
+.gamer-card a {
+    text-decoration: none !important;
+    outline: none !important;
+    color: inherit !important;
+}
+
+
+.gamer-card {
+    width: 450px;
+    height: 350px;
+    background: #141414;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform .25s ease, box-shadow .25s ease;
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.gamer-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(0, 255, 255, 0.28);
+    cursor: pointer;
+}
+
+/* --- IMAGEN --- */
+.card-image {
+    width: 100%;
+    height: 100%;
+    border-radius: 12px 12px 0 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* --- BARRA SUPERIOR (Cesta y Precio) --- */
+.card-top-action-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 18px;
+    background: #1f1f1f;
+    border-top: 1px solid rgba(255,255,255,0.05);
+}
+
+.action-add-to-cart {
+    display: flex;
+    align-items: center;
+    font-size: 0.9rem;
+    color: #e8e8e8;
+    cursor: pointer;
+    transition: opacity .2s;
+}
+
+.action-add-to-cart:hover {
+    opacity: .75;
+}
+
+/* Botón Añadir al carrito */
+.action-add-to-cart-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 6px 12px;
+    background-color: transparent; /* Azul brillante */
+    color: white;
+    font-weight: 500;
+    font-size: 0.95rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.action-add-to-cart-btn:hover {
+    background-color: transparent; /* Azul más oscuro al pasar el ratón */
+    border: 2px solid #00ffe7;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 247, 255, 0.2);
+}
+
+.action-add-to-cart-btn:active {
+    transform: translateY(1px);
+    box-shadow: none;
+}
+
+.add-text {
+    font-weight: 500;
+}
+
+.add-icon {
+    font-size: 1.1rem;
+}
+
+
+.card-price-container {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+/* --- INFORMACIÓN INFERIOR (Título + Corazón) --- */
+.card-bottom-info {
+    padding: 14px 18px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Título */
+.card-title {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #fafafa;
+    margin: 0;
+    line-height: 1.2;
+}
+
+/* BOTÓN FAVORITOS */
+.like-button-with-text {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    border: none;
+    background: transparent;
+    color: #888;
+    cursor: pointer;
+    transition: color .25s ease, transform .25s ease;
+    font-size: 0.9rem;
+    text-transform: none;
+    padding: 4px 6px;
+}
+
+.like-button-with-text:hover {
+    color: #00ffe7;
+    transform: scale(1.05);
+}
+
+.like-button-with-text.liked {
+    color: #00ffe7;
+}
+
+.like-icon {
+    transition: transform .25s ease;
+}
+
+.like-button-with-text.liked .like-icon {
+    transform: scale(1.15);
+}
+
+/* ------------------------------- */
+/*      VISTA LISTA (fila)         */
+/* ------------------------------- */
+
+.product-cards-wrapper--list .gamer-card {
+    flex-direction: row;
+    align-items: center;
+    height: 110px;
+    width: 95%;
+    padding: 10px;
+    box-shadow: none !important;
+    transform: none !important;
+    border-radius: 8px;
+}
+
+.product-cards-wrapper--list .card-image {
+    width: 100px;
+    height: 100px;
+    border-radius: 8px;
+    margin-right: 16px;
+}
+
+/* Ocultar barra de acción */
+.product-cards-wrapper--list .card-top-action-bar {
+    display: none;
+}
+
+/* Info compacta */
+.product-cards-wrapper--list .card-bottom-info {
+    padding: 0;
+    margin-left: 10px;
+    flex-grow: 1;
+}
+
+.product-cards-wrapper--list .card-title {
+    font-size: 1.1rem;
+}
+
+/* Botón wishlist más pequeño */
+.product-cards-wrapper--list .like-button-with-text {
+    font-size: 0.85rem;
+    gap: 4px;
+}
+
+/* ------------------------------- */
+/*          RESPONSIVE             */
+/* ------------------------------- */
+
+@media (max-width: 1290px) {
+    .gamer-card {
+        width: 100%;
+        height: 300px;
+    }
+    .card-image {
+        height: 100%;
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .gamer-card {
+        height: 280px;
+    }
+    .card-title {
+        font-size: 1.2rem;
+    }
+    .card-price-container {
+        font-size: 1rem;
+    }
+}

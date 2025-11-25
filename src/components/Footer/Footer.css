@@ -1,0 +1,67 @@
+/* src/components/Footer.css */
+
+.main-footer {
+    /* Fondo oscuro y elegante */
+    background-color: #1a1a1a; 
+    color: #ffffff;
+    padding: 40px 0;
+    font-size: 0.95rem;
+    position: relative; /* Asegura que no interfiera con el fondo Squares */
+    z-index: 10; /* Se mantiene sobre el contenido */
+}
+
+.footer-content-container {
+    display: flex;
+    justify-content: space-between; /* Distribuye las columnas */
+    max-width: 1200px;
+    margin: 0 auto; /* Centra el contenido */
+    padding: 0 5%;
+    flex-wrap: wrap; /* Permite que las columnas se apilen en móvil */
+}
+
+.footer-section {
+    padding: 15px;
+    min-width: 200px; /* Ancho mínimo para mantener la estructura */
+}
+
+.footer-section h3 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    color: #f0f0f0;
+    border-bottom: 2px solid #555; /* Línea sutil bajo el título */
+    padding-bottom: 5px;
+}
+
+/* Estilos de la lista y enlaces */
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section li {
+    font-size: 18px;
+}
+
+.footer-section a {
+    color: #b0b0b0; /* Gris suave para enlaces */
+    text-decoration: none;
+    line-height: 1.8;
+    transition: color 0.3s ease;
+}
+
+.footer-section a:hover {
+    color: #ffffff; /* Blanco al pasar el mouse */
+}
+
+/* Estilos de redes sociales */
+.social-icons a {
+    color: #ffffff;
+    margin-right: 15px;
+    font-size: 1.5rem;
+    opacity: 0.8;
+}
+
+.social-icons a:hover {
+    opacity: 1;
+    color: #525252; /* Color de acento al pasar el mouse */
+}
